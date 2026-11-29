@@ -12,4 +12,4 @@ Olá! Sou o Filipe, estudante de Engenharia Informática na UTAD, com experiênc
 - `write-ups/`: o que fiz no meu laboratório e o que aprendi
 - `scripts/`: pequenos scripts meus
 
-**Nota:** não publico conteúdo de cursos, nem soluções de laboratórios ou de exames. Só as minhas notas e o que faço no meu próprio laboratório.
+**Nota:** não publico conteúdo de cursos, nem soluções de laboratórios ou de exames.
