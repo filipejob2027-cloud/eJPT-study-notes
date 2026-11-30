@@ -1,4 +1,4 @@
-# cybersecurity-labs
+# eJPT-study-notes
 Notas e laboratórios de cibersegurança: preparação para o eJPT e prática em Kali Linux
 
 Olá! Sou o Filipe, estudante de Engenharia Informática na UTAD, com experiência em desenvolvimento de software e web (C#, ASP.NET Core MVC, Entity Framework, SQL Server, JavaScript, HTML/CSS, Python e Git) e a mudar o foco para a cibersegurança. Os meus projetos incluem um marketplace de veículos, uma aplicação de alertas meteorológicos e um jogo 3D, que estão nos outros repositórios deste perfil.
